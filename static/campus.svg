@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffaf91"/><stop offset="1" stop-color="#ffe8a7"/></linearGradient>
+<pattern id="arc" width="80" height="140" patternUnits="userSpaceOnUse" y="210"><path fill="#613d66" d="M10 140V50a30 30 0 0 1 60 0v90"/><path fill="#312d50" d="M10 140V50Q15 16 49 22Q25 39 25 60V140"/></pattern>
+<g id="tree"><path fill="#283953" d="M0 340Q-32 220 3 130Q39 238 0 340"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v390H0z"/>
+<circle fill="#fff3bc" cx="552" cy="154" r="88"/>
+<path fill="#cc7781" d="M0 255L189 158 405 280 700 166 800 206V390H0"/>
+<path fill="#df775b" d="M0 205H800V350H0zM270 100h110v120H270z"/>
+<path fill="#843e58" d="M380 100l31 24v91h-31z"/>
+<path fill="#453251" d="M252 105l73-60 74 60zM0 201h800v14H0z"/>
+<circle cx="325" cy="150" r="29" fill="#ffdb94"/><path stroke="#6c3951" stroke-width="5" fill="none" d="M325 129v21l14 7"/>
+<path fill="url(#arc)" d="M0 215h800v126H0z"/>
+<path fill="#2e304f" d="M0 329h800v61H0z"/>
+<path fill="#ffae78" d="M303 329h45l107 61H175z"/>
+<use href="#tree" x="60"/><use href="#tree" x="106" y="23"/><use href="#tree" x="686"/><use href="#tree" x="740" y="-34"/>
+<path fill="none" stroke="#633c55" stroke-width="3" d="M125 87q12-4 18 6 5-12 18-10M183 60q9 0 14 6 6-9 15-9"/>
+</svg>
